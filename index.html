@@ -1,65 +1,128 @@
 <!doctype html>
-<html lang="es">
+<html lang="es" dir="ltr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Comercial Exponort — Abastecimiento frutícola para retail y mayoristas</title>
   <meta name="description" content="Abastecimiento de uvas de mesa y carozos para retail y mayoristas en Chile. Planificación estacional, cadena de frío y documentación conforme.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="canonical" href="https://comercialexponort.com/">
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Comercial Exponort — Abastecimiento frutícola para retail y mayoristas">
+  <meta property="og:description" content="Abastecimiento de uvas de mesa y carozos para retail y mayoristas en Chile. Planificación estacional, cadena de frío y documentación conforme.">
   <meta property="og:image" content="/assets/og-image.svg">
+  <meta property="og:url" content="https://comercialexponort.com/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Comercial Exponort — Abastecimiento frutícola para retail y mayoristas">
+  <meta name="twitter:description" content="Abastecimiento de uvas de mesa y carozos para retail y mayoristas en Chile. Planificación estacional, cadena de frío y documentación conforme.">
+  <meta name="twitter:image" content="/assets/og-image.svg">
+
+  <!-- Icons -->
   <link rel="icon" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/favicon.png">
+
+  <!-- Tailwind CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Base styles -->
   <style>
+    html { scroll-behavior: smooth; }
     .hero-overlay { background: linear-gradient(180deg, rgba(15,23,42,.35), rgba(15,23,42,.75)); }
     .kicker { letter-spacing:.08em; text-transform:uppercase; }
     .card { border:1px solid rgb(226 232 240); box-shadow: 0 10px 20px -12px rgba(2,6,23,.12);}
+    .nav-link { position: relative; }
+    .nav-link:focus-visible { outline: 2px solid #0f172a; outline-offset: 2px; border-radius: .5rem; }
+    /* reduce CLS en imágenes */
+    img[loading="lazy"] { contain-intrinsic-size: 800px 450px; }
+    /* ocultar botón "menu" en desktop */
+    @media (min-width: 768px){ #menuBtn { display:none; } #mobileNav{ display:none !important; } }
   </style>
+
+  <!-- Schema.org minimal (sin datos sensibles) -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Organization",
+    "name":"Comercial Exponort",
+    "url":"https://comercialexponort.com/",
+    "email":"administracion@comercialexponort.com",
+    "logo":"https://comercialexponort.com/assets/og-image.svg"
+  }
+  </script>
 </head>
 <body class="text-slate-800 bg-white">
+<a href="#inicio" class="sr-only focus:not-sr-only focus:absolute focus:m-3 focus:p-2 focus:bg-white focus:rounded-lg focus:shadow">Saltar al contenido</a>
 
+<!-- HEADER -->
 <header class="sticky top-0 z-50 backdrop-blur bg-white/85 border-b border-slate-200/60">
   <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
     <div class="flex items-center gap-3">
+      <img src="/assets/favicon.png" alt="" class="h-6 w-6 rounded">
       <div class="font-semibold tracking-tight">Comercial Exponort</div>
     </div>
-    <nav class="hidden md:flex items-center gap-6 text-sm">
-      <a href="#nosotros" class="hover:text-slate-900">Nosotros</a>
-      <a href="#productos" class="hover:text-slate-900">Productos</a>
-      <a href="#servicios" class="hover:text-slate-900">Servicios</a>
-      <a href="#operacion" class="hover:text-slate-900">Operación y estándares</a>
-      <a href="#clientes" class="hover:text-slate-900">Clientes</a>
-      <a href="#contacto" class="hover:text-slate-900">Contacto</a>
+
+    <nav class="hidden md:flex items-center gap-6 text-sm" aria-label="Principal">
+      <a href="#nosotros" class="hover:text-slate-900 nav-link">Nosotros</a>
+      <a href="#productos" class="hover:text-slate-900 nav-link">Productos</a>
+      <a href="#servicios" class="hover:text-slate-900 nav-link">Servicios</a>
+      <a href="#operacion" class="hover:text-slate-900 nav-link">Operación y estándares</a>
+      <a href="#clientes" class="hover:text-slate-900 nav-link">Clientes</a>
+      <a href="#contacto" class="hover:text-slate-900 nav-link">Contacto</a>
     </nav>
-    <a href="#contacto" class="px-4 py-2 rounded-2xl bg-slate-900 text-white text-sm shadow-sm hover:opacity-95">Solicitar información</a>
+
+    <div class="flex items-center gap-3">
+      <a href="#contacto" class="px-4 py-2 rounded-2xl bg-slate-900 text-white text-sm shadow-sm hover:opacity-95">Solicitar información</a>
+      <button id="menuBtn" aria-controls="mobileNav" aria-expanded="false" class="md:hidden p-2 rounded-lg border border-slate-300" aria-label="Abrir menú">
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
   </div>
+
+  <!-- Mobile nav -->
+  <nav id="mobileNav" class="md:hidden border-t border-slate-200 bg-white/95 hidden" aria-label="Móvil">
+    <div class="max-w-7xl mx-auto px-4 py-3 grid gap-3 text-sm">
+      <a href="#nosotros" class="py-2">Nosotros</a>
+      <a href="#productos" class="py-2">Productos</a>
+      <a href="#servicios" class="py-2">Servicios</a>
+      <a href="#operacion" class="py-2">Operación y estándares</a>
+      <a href="#clientes" class="py-2">Clientes</a>
+      <a href="#contacto" class="py-2">Contacto</a>
+    </div>
+  </nav>
 </header>
 
-<section class="relative text-white">
-  <img src="/assets/hero.jpg" alt="Operación logística frutícola" class="absolute inset-0 w-full h-full object-cover">
+<!-- HERO -->
+<section id="inicio" class="relative text-white">
+  <img src="/assets/hero.jpg" alt="Operación logística frutícola" class="absolute inset-0 w-full h-full object-cover" fetchpriority="high">
   <div class="hero-overlay relative">
     <div class="max-w-7xl mx-auto px-4 py-16 md:py-24">
       <div class="max-w-4xl">
         <div class="kicker text-sky-300 text-xs">Abastecimiento para retail y mayoristas</div>
-        <h1 class="mt-2 text-2xl md:text-4xl font-bold leading-tight tracking-tight">Nos encargamos de llevar lo mejor del campo a tu mesa. Somos tu partner estratégico de abastecimiento</h1>
-        <p class="mt-4 text-slate-100 md:text-base">Nuestra empresa cuenta con mas de 20 años de experiencia en uvas de mesa y carozos, enfocados en planificación, calidad y cumplimiento. Gestionamos programas estacionales con planificación por semana, procesos, cadena de frío, coordinación de ventanas y documentación conforme para nuestros clientes. Operamos con foco en estabilidad de reposición, servicio y estándares de calidad</p>
+        <h1 class="mt-2 text-2xl md:text-4xl font-bold leading-tight tracking-tight">Somos tu partner estratégico de abastecimiento</h1>
+        <p class="mt-4 text-slate-100 md:text-base">Nuestra empresa cuenta con más de 20 años de experiencia en uvas de mesa y carozos, enfocados en planificación, calidad y cumplimiento. Gestionamos programas estacionales con planificación por semana, procesos, cadena de frío, coordinación de ventanas y documentación conforme para nuestros clientes. Operamos con foco en estabilidad de reposición, servicio y estándares de calidad. Nos encargamos de llevar lo mejor del campo a tu mesa.</p>
       </div>
     </div>
   </div>
 </section>
 
+<!-- NOSOTROS -->
 <section id="nosotros" class="py-16 md:py-20 bg-gradient-to-b from-white to-slate-50">
   <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
     <div>
       <div class="kicker text-sky-600 text-xs">Quiénes somos</div>
       <h2 class="mt-2 text-2xl md:text-3xl font-semibold tracking-tight">Experiencia y enfoque operativo</h2>
       <p class="mt-3 text-slate-700 md:text-base">Exponort cuenta con más de veinte años vinculando productores con cadenas de retail y mayoristas en Chile. El equipo coordina la cosecha, packing y distribución con el objetivo de asegurar entregas en tiempo, con la calidad y presentación convenidas.</p>
-      <p class="mt-3 text-slate-700 md:text-base">Trabajamos con procesos estandarizados, parámetros medibles y comunicación permanente entre origen y destino, de modo de anticipar contingencias y sostener la continuidad del negocio</p>
+      <p class="mt-3 text-slate-700 md:text-base">Trabajamos con procesos estandarizados, parámetros medibles y comunicación permanente entre origen y destino, de modo de anticipar contingencias y sostener la continuidad del negocio.</p>
     </div>
     <div class="rounded-3xl overflow-hidden border border-slate-200 shadow-sm">
-      <img class="w-full h-80 object-cover" src="/assets/packing.jpg" alt="Selección y packing">
+      <img class="w-full h-80 object-cover" src="/assets/packing.jpg" alt="Selección y packing" loading="lazy">
     </div>
   </div>
 </section>
 
+<!-- PRODUCTOS -->
 <section id="productos" class="py-16 md:py-20">
   <div class="max-w-7xl mx-auto px-4">
     <div class="kicker text-emerald-600 text-xs">Productos</div>
@@ -67,20 +130,20 @@
     <p class="text-slate-700 mt-2 max-w-4xl">Abastecemos uvas de mesa y carozos bajo estándares definidos con cada cliente. Los parámetros incluyen calibre, firmeza, presentación, color, entre otros, junto con formatos de empaque habituales para góndola y reposición en CD.</p>
     <div class="mt-8 grid md:grid-cols-2 gap-6">
       <div class="rounded-3xl card bg-white overflow-hidden">
-        <img class="w-full h-56 object-cover" src="/assets/grapes.jpg" alt="Uvas de mesa">
+        <img class="w-full h-56 object-cover" src="/assets/grapes.jpg" alt="Uvas de mesa" loading="lazy">
         <div class="p-6">
           <div class="text-base font-semibold">Uvas de mesa</div>
           <ul class="mt-2 text-sm text-slate-700 list-disc pl-5 space-y-1">
             <li>Variedades seedless y tradicionales.</li>
             <li>Parámetros acordados: calidad objetiva, calibre, firmeza, etc.</li>
             <li>Formatos: clamshell, bandejas, pote y cajas según planograma.</li>
-            <li>Temporada referencial: diciembre — junio</li>
+            <li>Temporada referencial: diciembre — junio.</li>
           </ul>
         </div>
       </div>
 
       <div class="rounded-3xl card bg-white overflow-hidden">
-        <img class="w-full h-56 object-cover" src="/assets/carozos.jpg" alt="Carozos">
+        <img class="w-full h-56 object-cover" src="/assets/carozos.jpg" alt="Carozos" loading="lazy">
         <div class="p-6">
           <div class="text-base font-semibold">Carozos</div>
           <ul class="mt-2 text-sm text-slate-700 list-disc pl-5 space-y-1">
@@ -95,6 +158,7 @@
   </div>
 </section>
 
+<!-- SERVICIOS -->
 <section id="servicios" class="py-16 md:py-20 bg-slate-50">
   <div class="max-w-7xl mx-auto px-4">
     <div class="kicker text-sky-600 text-xs">Servicios</div>
@@ -102,7 +166,7 @@
     <div class="mt-6 grid lg:grid-cols-3 gap-6">
       <div class="rounded-3xl card bg-white overflow-hidden p-6">
         <div class="text-base font-semibold">Planificación</div>
-        <p class="text-sm text-slate-700 mt-2">Proyecciones por semana, coordinación de volúmenes y definición de ventanas y cut‑offs con centros de distribución.</p>
+        <p class="text-sm text-slate-700 mt-2">Proyecciones por semana, coordinación de volúmenes y definición de ventanas y cut-offs con centros de distribución.</p>
       </div>
       <div class="rounded-3xl card bg-white overflow-hidden p-6">
         <div class="text-base font-semibold">Recepción y packing</div>
@@ -118,7 +182,7 @@
       </div>
       <div class="rounded-3xl card bg-white overflow-hidden p-6">
         <div class="text-base font-semibold">Cadena de frío</div>
-        <p class="text-sm text-slate-700 mt-2">Condiciones de pre‑frío y monitoreo de temperatura para resguardar la vida útil y presentación en sala.</p>
+        <p class="text-sm text-slate-700 mt-2">Condiciones de pre-frío y monitoreo de temperatura para resguardar la vida útil y presentación en sala.</p>
       </div>
       <div class="rounded-3xl card bg-white overflow-hidden p-6">
         <div class="text-base font-semibold">Seguimiento</div>
@@ -128,33 +192,35 @@
   </div>
 </section>
 
+<!-- OPERACION -->
 <section id="operacion" class="py-16 md:py-20">
   <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
     <div>
       <div class="kicker text-emerald-600 text-xs">Operación y estándares</div>
       <h2 class="mt-2 text-2xl md:text-3xl font-semibold tracking-tight">Parámetros y control</h2>
-      <p class="mt-3 text-slate-700 md:text-base">La operación se estructura en procesos definidos con responsables, registros y puntos de control. El seguimiento considera parámetros acordados por lote, etiquetado conforme (SSCC/EAN‑128) y trazabilidad desde el productor hasta la entrega en CD.</p>
+      <p class="mt-3 text-slate-700 md:text-base">La operación se estructura en procesos definidos con responsables, registros y puntos de control. El seguimiento considera parámetros acordados por lote, etiquetado conforme (SSCC/EAN-128) y trazabilidad desde el productor hasta la entrega en CD.</p>
       <ul class="mt-5 grid sm:grid-cols-2 gap-3 text-sm">
         <li class="rounded-xl bg-slate-50 p-3 border border-slate-200">Trazabilidad por lote</li>
         <li class="rounded-xl bg-slate-50 p-3 border border-slate-200">Etiquetado y SSCC</li>
-        <li class="rounded-xl bg-slate-50 p-3 border border-slate-200">Ventanas y cut‑offs acordados</li>
+        <li class="rounded-xl bg-slate-50 p-3 border border-slate-200">Ventanas y cut-offs acordados</li>
         <li class="rounded-xl bg-slate-50 p-3 border border-slate-200">Control de temperatura</li>
       </ul>
     </div>
     <div class="rounded-3xl overflow-hidden border border-slate-200 shadow-sm">
-      <img class="w-full h-80 object-cover" src="/assets/quality.jpg?v=12" alt="Floración de carozos">
+      <img class="w-full h-80 object-cover" src="/assets/quality.jpg?v=12" alt="Floración de carozos" loading="lazy">
     </div>
   </div>
 </section>
 
+<!-- CLIENTES -->
 <section id="clientes" class="py-16 md:py-20 bg-white border-y border-slate-200/70">
   <div class="max-w-7xl mx-auto px-4">
     <div class="kicker text-sky-600 text-xs">Clientes</div>
     <h2 class="mt-2 text-2xl md:text-3xl font-semibold tracking-tight">Referencias</h2>
     <p class="text-slate-700 mt-2">Abastecemos cadenas de retail y clientes mayoristas en Chile.</p>
     <div class="mt-8 grid grid-cols-2 md:grid-cols-4 gap-6 items-center">
-      <img class="h-12 object-contain justify-self-center" src="/assets/logo-walmart.png?v=12" alt="Walmart Chile">
-      <img class="h-12 object-contain justify-self-center" src="/assets/logo-unimarc.png?v=12" alt="Unimarc (SMU)">
+      <img class="h-12 object-contain justify-self-center" src="/assets/logo-walmart.png?v=12" alt="Walmart Chile" loading="lazy" width="160" height="48">
+      <img class="h-12 object-contain justify-self-center" src="/assets/logo-unimarc.png?v=12" alt="Unimarc (SMU)" loading="lazy" width="160" height="48">
       <div class="h-12 grid place-items-center text-sm text-slate-500">Mayoristas</div>
       <div class="h-12 grid place-items-center text-sm text-slate-500">Centros de distribución</div>
     </div>
@@ -162,6 +228,7 @@
   </div>
 </section>
 
+<!-- CONTACTO -->
 <section id="contacto" class="py-16 md:py-20">
   <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-10">
     <div>
@@ -174,17 +241,59 @@
         <div><span class="font-semibold">Horario:</span> Lun–Vie 08:00–18:00 · Temporada: 7/7</div>
       </div>
     </div>
-    <form onsubmit="event.preventDefault(); const msg=document.querySelector('#msg').value||''; window.location.href=`mailto:administracion@comercialexponort.com?subject=Contacto%20sitio%20web&body=${encodeURIComponent(msg).slice(0,2000)}`" class="rounded-3xl border border-slate-200 bg-white shadow-sm p-6">
-      <label class="block text-sm font-medium">Mensaje</label>
+
+    <!-- Form: usa mailto (sin backend). Limita body a 2000 chars -->
+    <form onsubmit="event.preventDefault(); const v=(id)=>document.getElementById(id).value?.trim()||''; const cuerpo = ['Nombre: '+v('nombre'),'Empresa: '+v('empresa'),'Teléfono: '+v('fono'),'Correo: '+v('correo'),'Mensaje: '+v('msg')].join('%0A'); window.location.href = `mailto:administracion@comercialexponort.com?subject=Contacto%20sitio%20web&body=${encodeURIComponent(cuerpo).slice(0,2000)}`;" class="rounded-3xl border border-slate-200 bg-white shadow-sm p-6" aria-label="Formulario de contacto">
+      <div class="grid md:grid-cols-2 gap-4">
+        <div>
+          <label for="nombre" class="block text-sm font-medium">Nombre</label>
+          <input id="nombre" type="text" class="mt-2 w-full rounded-xl border border-slate-300 p-3 focus:outline-none focus:ring-2 focus:ring-slate-800" autocomplete="name">
+        </div>
+        <div>
+          <label for="empresa" class="block text-sm font-medium">Empresa</label>
+          <input id="empresa" type="text" class="mt-2 w-full rounded-xl border border-slate-300 p-3 focus:outline-none focus:ring-2 focus:ring-slate-800" autocomplete="organization">
+        </div>
+        <div>
+          <label for="fono" class="block text-sm font-medium">Teléfono</label>
+          <input id="fono" type="tel" class="mt-2 w-full rounded-xl border border-slate-300 p-3 focus:outline-none focus:ring-2 focus:ring-slate-800" autocomplete="tel">
+        </div>
+        <div>
+          <label for="correo" class="block text-sm font-medium">Correo</label>
+          <input id="correo" type="email" class="mt-2 w-full rounded-xl border border-slate-300 p-3 focus:outline-none focus:ring-2 focus:ring-slate-800" autocomplete="email">
+        </div>
+      </div>
+
+      <label for="msg" class="block text-sm font-medium mt-4">Mensaje</label>
       <textarea id="msg" rows="6" class="mt-2 w-full rounded-xl border border-slate-300 p-3 focus:outline-none focus:ring-2 focus:ring-slate-800" placeholder="Período, volúmenes, formatos y puntos de entrega…"></textarea>
+
       <button class="mt-4 w-full px-5 py-3 rounded-2xl bg-slate-900 text-white shadow-sm hover:opacity-95">Enviar</button>
       <p class="text-xs text-slate-500 mt-3">Al enviar se abrirá su cliente de correo con el mensaje prellenado.</p>
     </form>
   </div>
 </section>
 
+<!-- FOOTER -->
 <footer class="py-10 text-center text-xs text-slate-500">© <span id="y"></span> Comercial Exponort. Todos los derechos reservados.</footer>
-<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
 
+<!-- Scripts pequeños -->
+<script>
+  // año dinámico
+  document.getElementById('y').textContent = new Date().getFullYear();
+
+  // menú móvil
+  const btn = document.getElementById('menuBtn');
+  const nav = document.getElementById('mobileNav');
+  if (btn && nav) {
+    btn.addEventListener('click', () => {
+      const open = nav.classList.toggle('hidden') === false;
+      btn.setAttribute('aria-expanded', String(open));
+    });
+    // cerrar al hacer click en un enlace
+    nav.querySelectorAll('a').forEach(a => a.addEventListener('click',()=> {
+      nav.classList.add('hidden');
+      btn.setAttribute('aria-expanded','false');
+    }));
+  }
+</script>
 </body>
 </html>

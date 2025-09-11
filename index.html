@@ -3,22 +3,30 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Comercial Exponort — Fruta para retail: cosecha, proceso y distribución</title>
-  <meta name="description" content="Más de 20 años llevando lo mejor del campo a supermercados en Chile. Uvas y carozos con calidad, trazabilidad y entregas a tiempo.">
+  <title>Comercial Exponort — Calidad frutícola para retail</title>
+  <meta name="description" content="Más de 20 años conectando productores y retail en Chile. Uvas de mesa y frutas de carozo con cadena de frío, trazabilidad y entregas a tiempo.">
   <meta property="og:image" content="/assets/og-image.svg">
   <link rel="icon" href="/assets/favicon.png">
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
-    .hero-art { background: radial-gradient(60% 60% at 20% 20%, #0ea5e954 0%, transparent 60%), radial-gradient(50% 50% at 85% 30%, #22c55e4f 0%, transparent 60%), linear-gradient(180deg, rgba(15,23,42,.85), rgba(15,23,42,.92)), linear-gradient(135deg, #0b1020, #0f172a);}
-    .kicker { letter-spacing:.1em; text-transform:uppercase; }
+    .hero-art {
+      --c1:#0ea5e9; --c2:#22c55e;
+      background:
+        radial-gradient(60% 60% at 15% 20%, color-mix(in oklab,var(--c1),white 10%) 0%, transparent 60%),
+        radial-gradient(50% 50% at 85% 25%, color-mix(in oklab,var(--c2),white 10%) 0%, transparent 60%),
+        linear-gradient(180deg, rgba(15,23,42,.88), rgba(15,23,42,.96)),
+        linear-gradient(135deg, #0b1020, #0f172a);
+    }
+    .kicker { letter-spacing:.12em; text-transform:uppercase; }
     .card { border:1px solid rgb(226 232 240); box-shadow: 0 10px 20px -12px rgba(2,6,23,.12);}
-    .icon-tile { background: linear-gradient(135deg, #f8fafc, #f1f5f9); }
+    .icon-tile { background: linear-gradient(135deg, #f8fafc, #eef2f7); }
     .icon-badge { border-radius: 18px; padding:10px; display:inline-grid; place-items:center; }
     .svg { width:46px; height:46px; }
   </style>
 </head>
 <body class="text-slate-800 bg-white">
 
+  <!-- Header -->
   <header class="sticky top-0 z-50 backdrop-blur bg-white/85 border-b border-slate-200/60">
     <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
       <div class="flex items-center gap-3">
@@ -37,15 +45,14 @@
     </div>
   </header>
 
+  <!-- HERO -->
   <section class="hero-art text-white">
-    <div class="max-w-7xl mx-auto px-4 py-18 md:py-28">
-      <div class="max-w-3xl">
-        <div class="kicker text-sky-300 text-xs">Fruta chilena · Retail & Mayoristas</div>
-        <h1 class="mt-2 text-3xl md:text-5xl font-extrabold leading-tight tracking-tight">
-          Calidad frutícola para clientes exigentes
-        </h1>
+    <div class="max-w-7xl mx-auto px-4 py-18 md:py-28 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <div class="kicker text-sky-300 text-xs">Fruta chilena para retail</div>
+        <h1 class="mt-2 text-3xl md:text-5xl font-extrabold leading-tight tracking-tight">Calidad, trazabilidad y cumplimiento — sin excusas</h1>
         <p class="mt-4 text-slate-200 md:text-lg">
-          +20 años abasteciendo supermercados con <b>uvas de mesa</b> y <b>carozos</b>. Operación 7/7, <b>frío</b> y <b>trazabilidad</b> por lote.
+          Somos un partner operativo con más de <b>20 años</b> en la industria. Abastecemos <b>uvas de mesa</b> y <b>frutas de carozo</b> con <b>cadena de frío</b>, <b>documentación completa</b> y <b>cumplimiento de ventanas/cut‑offs</b>.
         </p>
         <div class="mt-6 flex flex-wrap items-center gap-3">
           <a href="#contacto" class="px-5 py-3 rounded-2xl bg-white/95 text-slate-900 shadow-sm">Pedir reunión</a>
@@ -58,47 +65,59 @@
           <div class="rounded-2xl bg-white/10 backdrop-blur p-4 border border-white/20"><div class="text-xl font-bold">+20</div><div class="text-xs text-slate-200">Años experiencia</div></div>
         </div>
       </div>
+      <div class="rounded-3xl overflow-hidden border border-white/10">
+        <img src="/assets/hero-local.svg" alt="Operación frutícola" class="w-full h-full object-cover">
+      </div>
     </div>
   </section>
 
+  <!-- NOSOTROS -->
   <section id="nosotros" class="py-16 md:py-20 bg-gradient-to-b from-white to-slate-50">
     <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
       <div>
         <div class="kicker text-sky-600 text-xs">Quiénes somos</div>
-        <h2 class="mt-2 text-2xl md:text-3xl font-semibold tracking-tight">Calidad, trazabilidad y cumplimiento</h2>
-        <p class="mt-3 text-slate-600 md:text-lg">Conectamos productores con retail desde hace más de <b>20 años</b>. Especialistas en <b>uvas</b> y <b>carozos</b>, operamos con estándares, documentación y cumplimiento de ventanas/cut‑offs.</p>
+        <h2 class="mt-2 text-2xl md:text-3xl font-semibold tracking-tight">Un equipo orientado al detalle</h2>
+        <p class="mt-3 text-slate-600 md:text-lg">Trabajamos de la mano con productores, centros de distribución y tiendas. Nuestro foco es simple: <b>cero sorpresas</b> para el cliente y fruta que <b>llega bien</b>.</p>
         <ul class="mt-5 grid sm:grid-cols-2 gap-3 text-sm">
           <li class="rounded-xl bg-white p-3 border border-slate-200">Cadena de frío controlada 7/7</li>
           <li class="rounded-xl bg-white p-3 border border-slate-200">PO/OC, certificados y trazabilidad</li>
-          <li class="rounded-xl bg-white p-3 border border-slate-200">Relación con productores y CD</li>
+          <li class="rounded-xl bg-white p-3 border border-slate-200">Relación directa con productores y CD</li>
           <li class="rounded-xl bg-white p-3 border border-slate-200">Reportes operativos diarios</li>
         </ul>
       </div>
       <div class="rounded-3xl overflow-hidden border border-slate-200 shadow-sm">
-        <img referrerpolicy="no-referrer" crossorigin="anonymous" class="w-full h-80 object-cover" src="https://images.unsplash.com/photo-1611101146120-01d8111b9b2c?auto=format&fit=crop&w=1400&q=80" alt="Packing de uva" onerror="this.onerror=null;this.src='/assets/fallback.png';">
+        <img referrerpolicy="no-referrer" crossorigin="anonymous" class="w-full h-80 object-cover" 
+             src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1400&q=80" srcset="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1400&q=80 1x, https://images.unsplash.com/photo-1506807803488-8eafc15316c6?auto=format&fit=crop&w=1400&q=80 2x" 
+             alt="Packing y selección de uvas" onerror="this.onerror=null;this.src='/assets/fallback.png';">
       </div>
     </div>
   </section>
 
+  <!-- PRODUCTOS -->
   <section id="productos" class="py-16 md:py-20">
     <div class="max-w-7xl mx-auto px-4">
       <div class="kicker text-emerald-600 text-xs">Productos</div>
-      <h2 class="mt-2 text-2xl md:text-3xl font-semibold tracking-tight">Uvas de mesa y frutas de carozo</h2>
-      <div class="mt-6 grid md:grid-cols-2 gap-6">
+      <h2 class="mt-2 text-2xl md:text-4xl font-semibold tracking-tight">Uvas de mesa y frutas de carozo</h2>
+      <p class="text-slate-600 mt-2 max-w-3xl">Abastecemos volúmenes programados por semana, con consistencia en <b>calibre</b>, <b>brix</b>, <b>firmeza</b> y <b>vida útil</b>. Empaques listos para retail.</p>
+      <div class="mt-8 grid md:grid-cols-2 gap-6">
         <div class="rounded-3xl card bg-white overflow-hidden">
-          <img referrerpolicy="no-referrer" crossorigin="anonymous" class="w-full h-48 object-cover" src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1200&q=80" alt="Uvas de mesa" onerror="this.onerror=null;this.src='/assets/fallback.png';">
+          <img referrerpolicy="no-referrer" crossorigin="anonymous" class="w-full h-56 object-cover" 
+               src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1400&q=80" srcset="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1400&q=80 1x, https://images.unsplash.com/photo-1506807803488-8eafc15316c6?auto=format&fit=crop&w=1400&q=80 2x" 
+               alt="Uvas de mesa" onerror="this.onerror=null;this.src='/assets/fallback.png';">
           <div class="p-6">
             <div class="text-base font-semibold">Uvas de mesa</div>
-            <p class="text-sm text-slate-600 mt-2">Variedades seedless y tradicionales. Calibre y dulzor consistentes. Empaque retail.</p>
+            <p class="text-sm text-slate-600 mt-2">Seedless y tradicionales. Selección por lote, <b>brix objetivo</b>, ausencia de pudriciones y presentación consistente.</p>
             <div class="mt-3 text-xs text-slate-500">Temporada referencial: Dic — May</div>
           </div>
         </div>
 
         <div class="rounded-3xl card bg-white overflow-hidden">
-          <img referrerpolicy="no-referrer" crossorigin="anonymous" class="w-full h-48 object-cover" src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?auto=format&fit=crop&w=1200&q=80" alt="Frutas de carozo" onerror="this.onerror=null;this.src='/assets/fallback.png';">
+          <img referrerpolicy="no-referrer" crossorigin="anonymous" class="w-full h-56 object-cover" 
+               src="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?auto=format&fit=crop&w=1400&q=80" srcset="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?auto=format&fit=crop&w=1400&q=80 1x, https://images.unsplash.com/photo-1502741338009-cac2772e18bc?auto=format&fit=crop&w=1400&q=80 2x"
+               alt="Frutas de carozo" onerror="this.onerror=null;this.src='/assets/fallback.png';">
           <div class="p-6">
             <div class="text-base font-semibold">Frutas de carozo</div>
-            <p class="text-sm text-slate-600 mt-2">Duraznos, nectarines y ciruelas. Firmeza y vida útil para viaje largo.</p>
+            <p class="text-sm text-slate-600 mt-2">Duraznos, nectarines y ciruelas. <b>Firmeza</b> y <b>vida útil</b> para viaje largo, con especificaciones por cliente.</p>
             <div class="mt-3 text-xs text-slate-500">Temporada referencial: Nov — Mar</div>
           </div>
         </div>
@@ -106,11 +125,12 @@
     </div>
   </section>
 
+  <!-- SERVICIOS -->
   <section id="servicios" class="py-16 md:py-20 bg-slate-50">
     <div class="max-w-7xl mx-auto px-4">
       <div class="kicker text-sky-600 text-xs">Servicios</div>
       <h2 class="mt-2 text-2xl md:text-3xl font-semibold tracking-tight">Flujo de punta a punta</h2>
-      <p class="text-slate-600 mt-2 max-w-3xl">Cosecha, reproceso y packing, distribución con cadena de frío y documentación completa.</p>
+      <p class="text-slate-600 mt-2 max-w-3xl">Cosecha programada, reproceso y packing, distribución con cadena de frío y documentación completa por lote.</p>
       <div class="mt-8 grid lg:grid-cols-3 gap-6">
         <div class="rounded-3xl card bg-white overflow-hidden p-6">
           <div class="icon-tile rounded-2xl p-6">
@@ -122,7 +142,7 @@
             </span>
           </div>
           <div class="mt-4 text-base font-semibold">Cosecha</div>
-          <p class="text-sm text-slate-600 mt-2">Planificación por semana, estándares de corte y control en origen.</p>
+          <p class="text-sm text-slate-600 mt-2">Plan semanal, estándares de corte y <b>control en origen</b>.</p>
         </div>
 
         <div class="rounded-3xl card bg-white overflow-hidden p-6">
@@ -134,7 +154,7 @@
             </span>
           </div>
           <div class="mt-4 text-base font-semibold">Reproceso y packing</div>
-          <p class="text-sm text-slate-600 mt-2">Recepción, selección, empaque y etiquetado según estándar.</p>
+          <p class="text-sm text-slate-600 mt-2">Recepción, selección, empaque y <b>etiquetado</b> según estándar.</p>
         </div>
 
         <div class="rounded-3xl card bg-white overflow-hidden p-6">
@@ -158,7 +178,7 @@
             </span>
           </div>
           <div class="mt-4 text-base font-semibold">Calidad y documentación</div>
-          <p class="text-sm text-slate-600 mt-2">PO/OC, certificados e informes diarios por lote.</p>
+          <p class="text-sm text-slate-600 mt-2">PO/OC, certificados, SSCC e <b>informes diarios</b> por lote.</p>
         </div>
 
         <div class="rounded-3xl card bg-white overflow-hidden p-6">
@@ -170,7 +190,7 @@
             </span>
           </div>
           <div class="mt-4 text-base font-semibold">Cadena de frío</div>
-          <p class="text-sm text-slate-600 mt-2">Monitoreo de temperatura, control de mermas y vida útil.</p>
+          <p class="text-sm text-slate-600 mt-2">Monitoreo de temperatura y control de <b>mermas</b>.</p>
         </div>
 
         <div class="rounded-3xl card bg-white overflow-hidden p-6">
@@ -182,18 +202,19 @@
             </span>
           </div>
           <div class="mt-4 text-base font-semibold">Análisis y mejora</div>
-          <p class="text-sm text-slate-600 mt-2">KPIs operativos y acciones de mejora por temporada.</p>
+          <p class="text-sm text-slate-600 mt-2">KPIs operativos y acciones de <b>mejora continua</b>.</p>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- CALIDAD -->
   <section id="calidad" class="py-16 md:py-20">
     <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
       <div>
         <div class="kicker text-emerald-600 text-xs">Calidad</div>
         <h2 class="mt-2 text-2xl md:text-3xl font-semibold tracking-tight">Estándares y trazabilidad</h2>
-        <p class="mt-3 text-slate-600 md:text-lg">Protocolos de inocuidad y control de procesos en cada etapa. Documentación completa por lote y trazabilidad extremo a extremo.</p>
+        <p class="mt-3 text-slate-600 md:text-lg">Protocolos de inocuidad y control de procesos en cada etapa. Trazabilidad extremo a extremo y documentación disponible para auditorías.</p>
         <ul class="mt-5 grid sm:grid-cols-2 gap-3 text-sm">
           <li class="rounded-xl bg-slate-50 p-3 border border-slate-200">Checklists en recepción y pre‑frío</li>
           <li class="rounded-xl bg-slate-50 p-3 border border-slate-200">Registro fotográfico por OC</li>
@@ -202,19 +223,22 @@
         </ul>
       </div>
       <div class="rounded-3xl overflow-hidden border border-slate-200 shadow-sm">
-        <img referrerpolicy="no-referrer" crossorigin="anonymous" class="w-full h-80 object-cover" src="https://images.unsplash.com/photo-1562944965-4e4f2f1b1d4b?auto=format&fit=crop&w=1400&q=80" alt="Control de calidad" onerror="this.onerror=null;this.src='/assets/fallback.png';">
+        <img referrerpolicy="no-referrer" crossorigin="anonymous" class="w-full h-80 object-cover" 
+             src="https://images.unsplash.com/photo-1502741338009-cac2772e18bc?auto=format&fit=crop&w=1400&q=80" srcset="https://images.unsplash.com/photo-1502741338009-cac2772e18bc?auto=format&fit=crop&w=1400&q=80 1x, https://images.unsplash.com/photo-1464965911861-746a04b4bca6?auto=format&fit=crop&w=1400&q=80 2x"
+             alt="Control de calidad en packing" onerror="this.onerror=null;this.src='/assets/fallback.png';">
       </div>
     </div>
   </section>
 
+  <!-- CLIENTES -->
   <section id="clientes" class="py-16 md:py-20 bg-white border-y border-slate-200/70">
     <div class="max-w-7xl mx-auto px-4">
       <div class="kicker text-sky-600 text-xs">Confían en nosotros</div>
       <h2 class="mt-2 text-2xl md:text-3xl font-semibold tracking-tight">Clientes</h2>
       <p class="text-slate-600 mt-2">Abastecemos cadenas líderes de retail en Chile.</p>
       <div class="mt-8 grid grid-cols-2 md:grid-cols-4 gap-6 items-center">
-        
-        
+        <img class="h-12 object-contain justify-self-center" src="data:image/png;base64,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" alt="Walmart Chile">
+        <img class="h-12 object-contain justify-self-center" src="data:image/png;base64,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" alt="Unimarc (SMU)">
         <div class="h-12 grid place-items-center text-sm text-slate-500">Mayoristas</div>
         <div class="h-12 grid place-items-center text-sm text-slate-500">Exportadores / CD</div>
       </div>
@@ -222,6 +246,7 @@
     </div>
   </section>
 
+  <!-- CONTACTO -->
   <section id="contacto" class="py-16 md:py-20">
     <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-10">
       <div>

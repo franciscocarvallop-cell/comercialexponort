@@ -8,11 +8,8 @@
   <meta property="og:image" content="/assets/og-image.svg">
   <link rel="icon" href="/assets/favicon.png">
   <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Preload de imágenes críticas -->
-  <link rel="preload" as="image" href="/assets/hero.jpg">
-  <link rel="preload" as="image" href="/assets/grapes.jpg">
   <style>
-    .hero-art { background: linear-gradient(180deg, rgba(15,23,42,.88), rgba(15,23,42,.96)); }
+    .hero-overlay { background: linear-gradient(180deg, rgba(15,23,42,.7), rgba(15,23,42,.85)); }
     .kicker { letter-spacing:.12em; text-transform:uppercase; }
     .card { border:1px solid rgb(226 232 240); box-shadow: 0 10px 20px -12px rgba(2,6,23,.12);}
   </style>
@@ -37,25 +34,22 @@
   </div>
 </header>
 
-<section class="hero-art text-white">
-  <div class="max-w-7xl mx-auto px-4 py-18 md:py-28 grid md:grid-cols-2 gap-10 items-center">
-    <div>
-      <div class="kicker text-sky-300 text-xs">Fruta chilena para retail</div>
-      <h1 class="mt-2 text-3xl md:text-5xl font-extrabold leading-tight tracking-tight">Calidad, trazabilidad y cumplimiento — sin excusas</h1>
-      <p class="mt-4 text-slate-200 md:text-lg">+20 años abasteciendo <b>uvas de mesa</b> y <b>frutas de carozo</b> con <b>cadena de frío</b> y <b>documentación completa</b>. Ventanas y cut‑offs al día.</p>
-      <div class="mt-6 flex flex-wrap items-center gap-3">
-        <a href="#contacto" class="px-5 py-3 rounded-2xl bg-white/95 text-slate-900 shadow-sm">Pedir reunión</a>
-        <a href="#servicios" class="px-5 py-3 rounded-2xl border border-white/40">Ver servicios</a>
+<!-- HERO con foto real -->
+<section class="relative text-white">
+  <img referrerpolicy="no-referrer" crossorigin="anonymous"
+       src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=80" alt="Distribución por carretera" class="absolute inset-0 w-full h-full object-cover"
+       onerror="this.onerror=null;this.src='/assets/hero.jpg'">
+  <div class="hero-overlay relative">
+    <div class="max-w-7xl mx-auto px-4 py-18 md:py-28">
+      <div class="max-w-3xl">
+        <div class="kicker text-sky-300 text-xs">Fruta chilena para retail</div>
+        <h1 class="mt-2 text-3xl md:text-5xl font-extrabold leading-tight tracking-tight">Calidad, trazabilidad y cumplimiento — sin excusas</h1>
+        <p class="mt-4 text-slate-200 md:text-lg">+20 años abasteciendo <b>uvas de mesa</b> y <b>frutas de carozo</b> con <b>cadena de frío</b>, <b>documentación completa</b> y <b>ventanas/cut‑offs</b> al día.</p>
+        <div class="mt-6 flex flex-wrap items-center gap-3">
+          <a href="#contacto" class="px-5 py-3 rounded-2xl bg-white/95 text-slate-900 shadow-sm">Pedir reunión</a>
+          <a href="#servicios" class="px-5 py-3 rounded-2xl border border-white/40">Ver servicios</a>
+        </div>
       </div>
-      <div class="mt-8 grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
-        <div class="rounded-2xl bg-white/10 backdrop-blur p-4 border border-white/20"><div class="text-xl font-bold">24–48h</div><div class="text-xs text-slate-200">Lead time típico</div></div>
-        <div class="rounded-2xl bg-white/10 backdrop-blur p-4 border border-white/20"><div class="text-xl font-bold">7/7</div><div class="text-xs text-slate-200">Operación temporada</div></div>
-        <div class="rounded-2xl bg-white/10 backdrop-blur p-4 border border-white/20"><div class="text-xl font-bold">100%</div><div class="text-xs text-slate-200">Trazabilidad</div></div>
-        <div class="rounded-2xl bg-white/10 backdrop-blur p-4 border border-white/20"><div class="text-xl font-bold">+20</div><div class="text-xs text-slate-200">Años experiencia</div></div>
-      </div>
-    </div>
-    <div class="rounded-3xl overflow-hidden border border-white/10">
-      <img src="/assets/hero.jpg" alt="Operación frutícola" class="w-full h-full object-cover" width="1600" height="900" loading="eager" decoding="async">
     </div>
   </div>
 </section>
@@ -74,7 +68,8 @@
       </ul>
     </div>
     <div class="rounded-3xl overflow-hidden border border-slate-200 shadow-sm">
-      <img class="w-full h-80 object-cover" src="/assets/packing.jpg" alt="Packing y selección" width="1600" height="900" loading="lazy" decoding="async">
+      <img referrerpolicy="no-referrer" crossorigin="anonymous" class="w-full h-80 object-cover" 
+           src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1600&q=80" alt="Cámara de frío" onerror="this.onerror=null;this.src='/assets/packing.jpg'">
     </div>
   </div>
 </section>
@@ -86,7 +81,9 @@
     <p class="text-slate-600 mt-2 max-w-3xl">Programas por semana con <b>calibre, brix y firmeza</b> consistentes. Empaque retail y vida útil para viaje largo.</p>
     <div class="mt-8 grid md:grid-cols-2 gap-6">
       <div class="rounded-3xl card bg-white overflow-hidden">
-        <img class="w-full h-56 object-cover" src="/assets/grapes.jpg" alt="Uvas de mesa" width="1600" height="900" loading="lazy" decoding="async">
+        <img referrerpolicy="no-referrer" crossorigin="anonymous" class="w-full h-56 object-cover" 
+             src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1600&q=80" srcset="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1600&q=80 1x, https://images.unsplash.com/photo-1506807803488-8eafc15316c6?auto=format&fit=crop&w=1600&q=80 2x" 
+             alt="Uvas de mesa" onerror="this.onerror=null;this.src='/assets/grapes.jpg'">
         <div class="p-6">
           <div class="text-base font-semibold">Uvas de mesa</div>
           <p class="text-sm text-slate-600 mt-2">Seedless y tradicionales. Selección por lote, <b>brix objetivo</b> y presentación consistente.</p>
@@ -95,7 +92,9 @@
       </div>
 
       <div class="rounded-3xl card bg-white overflow-hidden">
-        <img class="w-full h-56 object-cover" src="/assets/stonefruit.jpg" alt="Frutas de carozo" width="1600" height="900" loading="lazy" decoding="async">
+        <img referrerpolicy="no-referrer" crossorigin="anonymous" class="w-full h-56 object-cover" 
+             src="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?auto=format&fit=crop&w=1600&q=80" srcset="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?auto=format&fit=crop&w=1600&q=80 1x, https://images.unsplash.com/photo-1502741338009-cac2772e18bc?auto=format&fit=crop&w=1600&q=80 2x"
+             alt="Frutas de carozo" onerror="this.onerror=null;this.src='/assets/stonefruit.jpg'">
         <div class="p-6">
           <div class="text-base font-semibold">Frutas de carozo</div>
           <p class="text-sm text-slate-600 mt-2">Duraznos, nectarines y ciruelas. <b>Firmeza</b> y <b>vida útil</b> para viaje largo.</p>
@@ -136,7 +135,8 @@
       </ul>
     </div>
     <div class="rounded-3xl overflow-hidden border border-slate-200 shadow-sm">
-      <img class="w-full h-80 object-cover" src="/assets/quality.jpg" alt="Control de calidad" width="1600" height="900" loading="lazy" decoding="async">
+      <img referrerpolicy="no-referrer" crossorigin="anonymous" class="w-full h-80 object-cover" 
+           src="https://images.unsplash.com/photo-1502741338009-cac2772e18bc?auto=format&fit=crop&w=1600&q=80" alt="Control de calidad" onerror="this.onerror=null;this.src='/assets/quality.jpg'">
     </div>
   </div>
 </section>
@@ -147,8 +147,8 @@
     <h2 class="mt-2 text-2xl md:text-3xl font-semibold tracking-tight">Clientes</h2>
     <p class="text-slate-600 mt-2">Abastecemos cadenas líderes de retail en Chile.</p>
     <div class="mt-8 grid grid-cols-2 md:grid-cols-4 gap-6 items-center">
-      <img class="h-12 object-contain justify-self-center" src="/assets/logo-walmart.png" alt="Walmart Chile" width="640" height="200">
-      <img class="h-12 object-contain justify-self-center" src="/assets/logo-unimarc.png" alt="Unimarc (SMU)" width="640" height="200">
+      <img class="h-12 object-contain justify-self-center" src="/assets/logo-walmart.png?v=1" alt="Walmart Chile">
+      <img class="h-12 object-contain justify-self-center" src="/assets/logo-unimarc.png?v=1" alt="Unimarc (SMU)">
       <div class="h-12 grid place-items-center text-sm text-slate-500">Mayoristas</div>
       <div class="h-12 grid place-items-center text-sm text-slate-500">Exportadores / CD</div>
     </div>

@@ -4,43 +4,35 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Comercial Exponort — Abastecimiento frutícola para retail y mayoristas</title>
-  <meta name="description" content="Abastecimiento de uvas de mesa y carozos para retail y mayoristas en Chile. Planificación estacional, cadena de frío y documentación conforme.">
+  <meta name="description" content="Abastecimiento de uvas de mesa y carozos para retail y mayoristas en Chile. Programas estacionales, cadena de frío y documentación conforme.">
   <meta name="theme-color" content="#0f172a">
   <link rel="canonical" href="https://comercialexponort.com/">
 
   <!-- Open Graph / Twitter -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Comercial Exponort — Abastecimiento frutícola para retail y mayoristas">
-  <meta property="og:description" content="Abastecimiento de uvas de mesa y carozos para retail y mayoristas en Chile. Planificación estacional, cadena de frío y documentación conforme.">
-  <meta property="og:image" content="/assets/og-image.svg">
+  <meta property="og:description" content="Abastecimiento de uvas de mesa y carozos para retail y mayoristas en Chile. Programas estacionales, cadena de frío y documentación conforme.">
+  <meta property="og:image" content="assets/og-image.svg">
   <meta property="og:url" content="https://comercialexponort.com/">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Comercial Exponort — Abastecimiento frutícola para retail y mayoristas">
-  <meta name="twitter:description" content="Abastecimiento de uvas de mesa y carozos para retail y mayoristas en Chile. Planificación estacional, cadena de frío y documentación conforme.">
-  <meta name="twitter:image" content="/assets/og-image.svg">
 
   <!-- Icons -->
-  <link rel="icon" href="/assets/favicon.png">
-  <link rel="apple-touch-icon" href="/assets/favicon.png">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
 
   <!-- Tailwind CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
 
-  <!-- Base styles -->
   <style>
     html { scroll-behavior: smooth; }
     .hero-overlay { background: linear-gradient(180deg, rgba(15,23,42,.35), rgba(15,23,42,.75)); }
     .kicker { letter-spacing:.08em; text-transform:uppercase; }
     .card { border:1px solid rgb(226 232 240); box-shadow: 0 10px 20px -12px rgba(2,6,23,.12);}
-    .nav-link { position: relative; }
     .nav-link:focus-visible { outline: 2px solid #0f172a; outline-offset: 2px; border-radius: .5rem; }
-    /* reduce CLS en imágenes */
-    img[loading="lazy"] { contain-intrinsic-size: 800px 450px; }
-    /* ocultar botón "menu" en desktop */
     @media (min-width: 768px){ #menuBtn { display:none; } #mobileNav{ display:none !important; } }
   </style>
 
-  <!-- Schema.org minimal (sin datos sensibles) -->
+  <!-- Schema.org -->
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
@@ -48,7 +40,7 @@
     "name":"Comercial Exponort",
     "url":"https://comercialexponort.com/",
     "email":"administracion@comercialexponort.com",
-    "logo":"https://comercialexponort.com/assets/og-image.svg"
+    "logo":"assets/og-image.svg"
   }
   </script>
 </head>
@@ -59,7 +51,7 @@
 <header class="sticky top-0 z-50 backdrop-blur bg-white/85 border-b border-slate-200/60">
   <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
     <div class="flex items-center gap-3">
-      <img src="/assets/favicon.png" alt="" class="h-6 w-6 rounded">
+      <img src="assets/favicon.png" alt="" class="h-6 w-6 rounded">
       <div class="font-semibold tracking-tight">Comercial Exponort</div>
     </div>
 
@@ -95,13 +87,15 @@
 
 <!-- HERO -->
 <section id="inicio" class="relative text-white">
-  <img src="/assets/hero.jpg" alt="Operación logística frutícola" class="absolute inset-0 w-full h-full object-cover" fetchpriority="high">
+  <img src="assets/hero.jpg" alt="Operación logística frutícola" class="absolute inset-0 w-full h-full object-cover" fetchpriority="high">
   <div class="hero-overlay relative">
     <div class="max-w-7xl mx-auto px-4 py-16 md:py-24">
       <div class="max-w-4xl">
         <div class="kicker text-sky-300 text-xs">Abastecimiento para retail y mayoristas</div>
         <h1 class="mt-2 text-2xl md:text-4xl font-bold leading-tight tracking-tight">Somos tu partner estratégico de abastecimiento</h1>
-        <p class="mt-4 text-slate-100 md:text-base">Nuestra empresa cuenta con más de 20 años de experiencia en uvas de mesa y carozos, enfocados en planificación, calidad y cumplimiento. Gestionamos programas estacionales con planificación por semana, procesos, cadena de frío, coordinación de ventanas y documentación conforme para nuestros clientes. Operamos con foco en estabilidad de reposición, servicio y estándares de calidad. Nos encargamos de llevar lo mejor del campo a tu mesa.</p>
+        <p class="mt-4 text-slate-100 md:text-base">
+          Más de 20 años de experiencia en uvas de mesa y carozos. Diseñamos programas estacionales que combinan planificación semanal, cadena de frío y documentación conforme, garantizando reposición estable y estándares de calidad.
+        </p>
       </div>
     </div>
   </div>
@@ -113,11 +107,15 @@
     <div>
       <div class="kicker text-sky-600 text-xs">Quiénes somos</div>
       <h2 class="mt-2 text-2xl md:text-3xl font-semibold tracking-tight">Experiencia y enfoque operativo</h2>
-      <p class="mt-3 text-slate-700 md:text-base">Exponort cuenta con más de veinte años vinculando productores con cadenas de retail y mayoristas en Chile. El equipo coordina la cosecha, packing y distribución con el objetivo de asegurar entregas en tiempo, con la calidad y presentación convenidas.</p>
-      <p class="mt-3 text-slate-700 md:text-base">Trabajamos con procesos estandarizados, parámetros medibles y comunicación permanente entre origen y destino, de modo de anticipar contingencias y sostener la continuidad del negocio.</p>
+      <p class="mt-3 text-slate-700 md:text-base">
+        En Exponort conectamos hace más de veinte años a productores con cadenas de retail y mayoristas. Coordinamos cosecha, packing y distribución para que cada entrega llegue en tiempo y con la presentación acordada.
+      </p>
+      <p class="mt-3 text-slate-700 md:text-base">
+        Nuestro sello: procesos claros, parámetros medibles y comunicación constante entre origen y destino para anticipar contingencias y mantener la continuidad del negocio.
+      </p>
     </div>
     <div class="rounded-3xl overflow-hidden border border-slate-200 shadow-sm">
-      <img class="w-full h-80 object-cover" src="/assets/packing.jpg" alt="Selección y packing" loading="lazy">
+      <img class="w-full h-80 object-cover" src="assets/packing.jpg" alt="Selección y packing" loading="lazy">
     </div>
   </div>
 </section>
@@ -127,15 +125,17 @@
   <div class="max-w-7xl mx-auto px-4">
     <div class="kicker text-emerald-600 text-xs">Productos</div>
     <h2 class="mt-2 text-2xl md:text-3xl font-semibold tracking-tight">Especificaciones</h2>
-    <p class="text-slate-700 mt-2 max-w-4xl">Abastecemos uvas de mesa y carozos bajo estándares definidos con cada cliente. Los parámetros incluyen calibre, firmeza, presentación, color, entre otros, junto con formatos de empaque habituales para góndola y reposición en CD.</p>
+    <p class="text-slate-700 mt-2 max-w-4xl">
+      Abastecemos uvas de mesa y carozos bajo estándares acordados con cada cliente. Definimos parámetros de calibre, firmeza, color y presentación, junto con formatos habituales para góndola y reposición en CD.
+    </p>
     <div class="mt-8 grid md:grid-cols-2 gap-6">
       <div class="rounded-3xl card bg-white overflow-hidden">
-        <img class="w-full h-56 object-cover" src="/assets/grapes.jpg" alt="Uvas de mesa" loading="lazy">
+        <img class="w-full h-56 object-cover" src="assets/grapes.jpg" alt="Uvas de mesa" loading="lazy">
         <div class="p-6">
           <div class="text-base font-semibold">Uvas de mesa</div>
           <ul class="mt-2 text-sm text-slate-700 list-disc pl-5 space-y-1">
             <li>Variedades seedless y tradicionales.</li>
-            <li>Parámetros acordados: calidad objetiva, calibre, firmeza, etc.</li>
+            <li>Parámetros objetivos: calidad, calibre y firmeza.</li>
             <li>Formatos: clamshell, bandejas, pote y cajas según planograma.</li>
             <li>Temporada referencial: diciembre — junio.</li>
           </ul>
@@ -143,12 +143,12 @@
       </div>
 
       <div class="rounded-3xl card bg-white overflow-hidden">
-        <img class="w-full h-56 object-cover" src="/assets/carozos.jpg" alt="Carozos" loading="lazy">
+        <img class="w-full h-56 object-cover" src="assets/carozos.jpg" alt="Carozos" loading="lazy">
         <div class="p-6">
           <div class="text-base font-semibold">Carozos</div>
           <ul class="mt-2 text-sm text-slate-700 list-disc pl-5 space-y-1">
             <li>Duraznos, nectarines y ciruelas.</li>
-            <li>Firmeza y color, calibre y vida útil.</li>
+            <li>Firmeza, color y vida útil.</li>
             <li>Presentación homogénea por lote.</li>
             <li>Temporada referencial: noviembre — marzo.</li>
           </ul>
@@ -166,27 +166,27 @@
     <div class="mt-6 grid lg:grid-cols-3 gap-6">
       <div class="rounded-3xl card bg-white overflow-hidden p-6">
         <div class="text-base font-semibold">Planificación</div>
-        <p class="text-sm text-slate-700 mt-2">Proyecciones por semana, coordinación de volúmenes y definición de ventanas y cut-offs con centros de distribución.</p>
+        <p class="text-sm text-slate-700 mt-2">Proyectamos volúmenes por semana, definimos ventanas y cut-offs con los centros de distribución.</p>
       </div>
       <div class="rounded-3xl card bg-white overflow-hidden p-6">
         <div class="text-base font-semibold">Recepción y packing</div>
-        <p class="text-sm text-slate-700 mt-2">Recepción en planta, selección y empaque según especificaciones, con consolidación conforme a los requerimientos de despacho.</p>
+        <p class="text-sm text-slate-700 mt-2">Recepción en planta, selección y empaque conforme a los parámetros definidos; consolidación de despachos.</p>
       </div>
       <div class="rounded-3xl card bg-white overflow-hidden p-6">
         <div class="text-base font-semibold">Distribución</div>
-        <p class="text-sm text-slate-700 mt-2">Ruteo y coordinación con transportistas, control de temperatura en tránsito y cumplimiento de ventanas.</p>
+        <p class="text-sm text-slate-700 mt-2">Ruteo con transportistas, control de temperatura en tránsito y cumplimiento de ventanas.</p>
       </div>
       <div class="rounded-3xl card bg-white overflow-hidden p-6">
         <div class="text-base font-semibold">Documentación</div>
-        <p class="text-sm text-slate-700 mt-2">PO/OC, certificados, SSCC, guías y respaldos requeridos para recepción en CD y auditorías.</p>
+        <p class="text-sm text-slate-700 mt-2">OC/PO, certificados, SSCC y respaldos requeridos para recepción en CD y auditorías.</p>
       </div>
       <div class="rounded-3xl card bg-white overflow-hidden p-6">
         <div class="text-base font-semibold">Cadena de frío</div>
-        <p class="text-sm text-slate-700 mt-2">Condiciones de pre-frío y monitoreo de temperatura para resguardar la vida útil y presentación en sala.</p>
+        <p class="text-sm text-slate-700 mt-2">Condiciones de pre-frío y monitoreo continuo que preservan vida útil y presentación.</p>
       </div>
       <div class="rounded-3xl card bg-white overflow-hidden p-6">
         <div class="text-base font-semibold">Seguimiento</div>
-        <p class="text-sm text-slate-700 mt-2">Indicadores de cumplimiento y reportes de avance para la toma de decisiones durante la temporada.</p>
+        <p class="text-sm text-slate-700 mt-2">Reportes e indicadores para decisiones ágiles durante la temporada.</p>
       </div>
     </div>
   </div>
@@ -198,7 +198,9 @@
     <div>
       <div class="kicker text-emerald-600 text-xs">Operación y estándares</div>
       <h2 class="mt-2 text-2xl md:text-3xl font-semibold tracking-tight">Parámetros y control</h2>
-      <p class="mt-3 text-slate-700 md:text-base">La operación se estructura en procesos definidos con responsables, registros y puntos de control. El seguimiento considera parámetros acordados por lote, etiquetado conforme (SSCC/EAN-128) y trazabilidad desde el productor hasta la entrega en CD.</p>
+      <p class="mt-3 text-slate-700 md:text-base">
+        Operamos con procesos claros, responsables definidos y registros que permiten trazabilidad completa. Cada lote se controla con parámetros acordados, etiquetado SSCC/EAN-128 y verificación de temperatura hasta la entrega en CD.
+      </p>
       <ul class="mt-5 grid sm:grid-cols-2 gap-3 text-sm">
         <li class="rounded-xl bg-slate-50 p-3 border border-slate-200">Trazabilidad por lote</li>
         <li class="rounded-xl bg-slate-50 p-3 border border-slate-200">Etiquetado y SSCC</li>
@@ -207,7 +209,7 @@
       </ul>
     </div>
     <div class="rounded-3xl overflow-hidden border border-slate-200 shadow-sm">
-      <img class="w-full h-80 object-cover" src="/assets/quality.jpg?v=12" alt="Floración de carozos" loading="lazy">
+      <img class="w-full h-80 object-cover" src="assets/quality.jpg" alt="Floración de carozos" loading="lazy">
     </div>
   </div>
 </section>
@@ -219,10 +221,10 @@
     <h2 class="mt-2 text-2xl md:text-3xl font-semibold tracking-tight">Referencias</h2>
     <p class="text-slate-700 mt-2">Abastecemos cadenas de retail y clientes mayoristas en Chile.</p>
     <div class="mt-8 grid grid-cols-2 md:grid-cols-4 gap-6 items-center">
-      <img class="h-12 object-contain justify-self-center" src="/assets/logo-walmart.png?v=12" alt="Walmart Chile" loading="lazy" width="160" height="48">
-      <img class="h-12 object-contain justify-self-center" src="/assets/logo-unimarc.png?v=12" alt="Unimarc (SMU)" loading="lazy" width="160" height="48">
+      <img class="h-12 object-contain justify-self-center" src="assets/logo-walmart.png" alt="Walmart Chile" loading="lazy" width="160" height="48">
+      <img class="h-12 object-contain justify-self-center" src="assets/logo-unimarc.png" alt="Unimarc (SMU)" loading="lazy" width="160" height="48">
+      <img class="h-12 object-contain justify-self-center" src="assets/logo-exponort.png" alt="Comercial Exponort" loading="lazy" width="160" height="48">
       <div class="h-12 grid place-items-center text-sm text-slate-500">Mayoristas</div>
-      <div class="h-12 grid place-items-center text-sm text-slate-500">Centros de distribución</div>
     </div>
     <p class="text-xs text-slate-500 mt-4">Las marcas y logotipos pertenecen a sus respectivos propietarios.</p>
   </div>
@@ -234,7 +236,9 @@
     <div>
       <div class="kicker text-emerald-600 text-xs">Contacto</div>
       <h2 class="mt-2 text-2xl md:text-3xl font-semibold tracking-tight">Solicitud de información</h2>
-      <p class="text-slate-700 mt-2">Para iniciar un programa, indíquenos período, estimación de volúmenes, formatos y puntos de entrega. Responderemos con una propuesta de coordinación y parámetros de servicio.</p>
+      <p class="text-slate-700 mt-2">
+        Para iniciar un programa, indícanos período, estimación de volúmenes, formatos y puntos de entrega. Responderemos con una propuesta de coordinación y parámetros de servicio.
+      </p>
       <div class="mt-6 space-y-2 text-sm">
         <div><span class="font-semibold">Email:</span> <a class="underline" href="mailto:administracion@comercialexponort.com">administracion@comercialexponort.com</a></div>
         <div><span class="font-semibold">Dirección:</span> <a class="underline" target="_blank" rel="noopener" href="https://maps.app.goo.gl/dz5SiezmyqLURJyy7">Ver ubicación en Google Maps</a></div>
@@ -242,7 +246,6 @@
       </div>
     </div>
 
-    <!-- Form: usa mailto (sin backend). Limita body a 2000 chars -->
     <form onsubmit="event.preventDefault(); const v=(id)=>document.getElementById(id).value?.trim()||''; const cuerpo = ['Nombre: '+v('nombre'),'Empresa: '+v('empresa'),'Teléfono: '+v('fono'),'Correo: '+v('correo'),'Mensaje: '+v('msg')].join('%0A'); window.location.href = `mailto:administracion@comercialexponort.com?subject=Contacto%20sitio%20web&body=${encodeURIComponent(cuerpo).slice(0,2000)}`;" class="rounded-3xl border border-slate-200 bg-white shadow-sm p-6" aria-label="Formulario de contacto">
       <div class="grid md:grid-cols-2 gap-4">
         <div>
@@ -275,7 +278,7 @@
 <!-- FOOTER -->
 <footer class="py-10 text-center text-xs text-slate-500">© <span id="y"></span> Comercial Exponort. Todos los derechos reservados.</footer>
 
-<!-- Scripts pequeños -->
+<!-- Scripts -->
 <script>
   // año dinámico
   document.getElementById('y').textContent = new Date().getFullYear();
@@ -285,10 +288,9 @@
   const nav = document.getElementById('mobileNav');
   if (btn && nav) {
     btn.addEventListener('click', () => {
-      const open = nav.classList.toggle('hidden') === false;
-      btn.setAttribute('aria-expanded', String(open));
+      const hidden = nav.classList.toggle('hidden');
+      btn.setAttribute('aria-expanded', String(!hidden));
     });
-    // cerrar al hacer click en un enlace
     nav.querySelectorAll('a').forEach(a => a.addEventListener('click',()=> {
       nav.classList.add('hidden');
       btn.setAttribute('aria-expanded','false');
